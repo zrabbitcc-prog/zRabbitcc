@@ -1,0 +1,6 @@
+{
+  "name": "OAU Bus Tracker",
+  "description": "Real-time campus shuttle tracker for Obafemi Awolowo University with live bus ETAs, inferred paths across 9 fixed stops, on-path boarding requests, and driver shift controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
